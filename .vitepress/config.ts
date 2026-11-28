@@ -124,7 +124,7 @@ export default defineConfig({
         ],
       },
       {
-        text: 'v0.2.1',
+        text: 'v0.2.3',
         items: [
           { text: 'Release notes', link: 'https://github.com/wickra-lib/wickra-xray/releases' },
           { text: 'Changelog', link: 'https://github.com/wickra-lib/wickra-xray/blob/main/CHANGELOG.md' },
