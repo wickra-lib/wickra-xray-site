@@ -4,7 +4,7 @@ title: Wickra X-Ray — a free market-microstructure explorer
 titleTemplate: false
 
 hero:
-  name: "Wickra X-Ray"
+  name: "Wickra X-Ray "
   text: "See what only Wickra computes."
   tagline: "A free explorer that shows, historically, footprint, order-book heatmap, liquidation map and funding/OI divergence — one data-driven core folds a recorded dataset into render frames, drawn in the browser."
   image:
@@ -49,7 +49,7 @@ const installTabs = [
   { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-xray' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-xray-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-xray/releases' },
-  { label: 'C#',     lang: 'bash', code: 'dotnet add package WickraXray' },
+  { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Xray' },
   { label: 'Go',     lang: 'bash', code: 'go get github.com/wickra-lib/wickra-xray-go' },
   { label: 'Java',   lang: 'xml',  code: '<!-- Maven Central -->\n<dependency>\n  <groupId>org.wickra</groupId>\n  <artifactId>wickra-xray</artifactId>\n  <version>0.2.3</version>\n</dependency>' },
   { label: 'R',      lang: 'r',    code: 'install.packages("wickraxray", repos = "https://wickra-lib.r-universe.dev")' },

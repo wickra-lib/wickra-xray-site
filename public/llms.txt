@@ -14,3 +14,22 @@ Wickra X-Ray is one data-driven core (`xray-core`): a serde `XraySpec` is folded
 ## Related
 
 - [Wickra](https://wickra.org): The streaming-indicator core of the Wickra family.
+
+## Pages
+
+- [Demo](https://xray.wickra.org/demo): the indicator core running in the browser.
+- [Benchmarks](https://xray.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://xray.wickra.org/about): what it is, who it is for, how it is built.
+- [Wickra X-Ray for Rust](https://xray.wickra.org/api/rust): install line and a first example.
+- [Wickra X-Ray for Python](https://xray.wickra.org/api/python): install line and a first example.
+- [Wickra X-Ray for Node.js](https://xray.wickra.org/api/node): install line and a first example.
+- [Wickra X-Ray for WebAssembly](https://xray.wickra.org/api/wasm): install line and a first example.
+- [Wickra X-Ray for C and C++](https://xray.wickra.org/api/c): install line and a first example.
+- [Wickra X-Ray for C#](https://xray.wickra.org/api/csharp): install line and a first example.
+- [Wickra X-Ray for Go](https://xray.wickra.org/api/go): install line and a first example.
+- [Wickra X-Ray for Java](https://xray.wickra.org/api/java): install line and a first example.
+- [Wickra X-Ray for R](https://xray.wickra.org/api/r): install line and a first example.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.
