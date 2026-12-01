@@ -4,7 +4,7 @@ Idiomatic .NET over the C ABI. Construct an `Xray` from a JSON spec, then drive 
 with `Command(json) -> json` — load a dataset, then build a frame.
 
 ```bash
-dotnet add package WickraXray
+dotnet add package Wickra.Xray
 ```
 
 ```csharp
