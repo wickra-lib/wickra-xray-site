@@ -29,12 +29,13 @@ Node.js, WASM and — over a C ABI — C, C++, C#, Go, Java and R, plus a web fr
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free for
-any use including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-xray).
+The frame core, the CLI and the Vue + Canvas renderer are all in
+[wickra-lib/wickra-xray](https://github.com/wickra-lib/wickra-xray). License:
+[MIT](https://github.com/wickra-lib/wickra-xray/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-xray/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra X-Ray is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. It renders microstructure; it does not give financial
-advice. Use it at your own risk.
+A panel draws what the recorded dataset holds; levels on a heatmap or a liquidation map
+are history, not support.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

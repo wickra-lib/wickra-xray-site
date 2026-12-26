@@ -142,5 +142,5 @@ computed from the same typed microstructure feeds that
 [`wickra-exchange`](https://github.com/wickra-lib/wickra-exchange) produce, so an X-ray
 shows exactly the numbers a backtest or a live chart would see.
 
-> Wickra X-Ray is a software library, not a trading system, and gives no financial
-> advice — use at your own risk.
+> A picture of past microstructure is something to study, not a signal to follow.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
