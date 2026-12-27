@@ -4,11 +4,11 @@ The native crate. Fold an `XraySpec` over a `Dataset` with `build_frame` to get 
 `XrayFrame` of render data-models.
 
 ```bash
-cargo add wickra-xray
+cargo add wickra-xray-core
 ```
 
 ```rust
-use xray_core::{build_frame, Dataset, XraySpec};
+use wickra_xray_core::{build_frame, Dataset, XraySpec};
 
 const SPEC: &str = r#"{
     "dataset_ref": "m",

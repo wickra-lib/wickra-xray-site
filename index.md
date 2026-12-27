@@ -48,7 +48,7 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-xray' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-xray' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-xray' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-xray-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-xray-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-xray/releases' },
   { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Xray' },
