@@ -5,13 +5,12 @@ that drives the bundled web renderer. The same `Xray` handle and JSON command pr
 as the native bindings, producing byte-identical frames.
 
 ```bash
-npm install wickra-xray-wasm
+npm install wickra-xray-wasm    # a build for bundlers, ready on import
+# without a bundler, from the repository: wasm-pack build bindings/wasm --target web
 ```
 
 ```javascript
-import init, { Xray } from 'wickra-xray-wasm'
-
-await init()
+import { Xray } from 'wickra-xray-wasm'
 
 const spec = JSON.stringify({
   dataset_ref: 'm',
