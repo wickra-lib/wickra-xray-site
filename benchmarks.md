@@ -3,13 +3,7 @@ title: Benchmarks
 description: "An X-Ray's cost is dominated by folding a dataset (trades, order-book diffs, funding/OI) into the four microstructure panels and materialising an XrayFrame. The benchmarks here…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra X-Ray. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra X-Ray benchmarks
 
 An X-Ray's cost is dominated by folding a dataset (trades, order-book diffs,
 funding/OI) into the four microstructure panels and materialising an `XrayFrame`.
@@ -37,9 +31,8 @@ cargo bench -p wickra-xray-bench
 
 ## Results
 
-Measured on one developer machine (release build, `parallel` feature), median
-criterion estimates. Treat these as orders of magnitude, not guarantees — they
-vary with CPU and toolchain.
+Release build with the `parallel` feature, one developer machine, median of the
+criterion samples. How the panel count scales the time is what carries over.
 
 `build_frame`, full fold to the last event:
 
@@ -60,5 +53,3 @@ bounded. `frame` and `frame_at(ts)` share the same fold cost for the same window
 These figures bound the frame-build overhead only. End-to-end time in a real run
 also depends on loading the dataset from disk or a live feed, which these
 in-process benchmarks do not capture.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-xray/blob/main/BENCHMARKS.md), measured with the commands it names.

@@ -4,12 +4,14 @@ title: Wickra X-Ray — a free market-microstructure explorer
 titleTemplate: false
 
 hero:
-  name: "Wickra X-Ray"
+  name: "Wickra X-Ray "
   text: "See what only Wickra computes."
   tagline: "A free explorer that shows, historically, footprint, order-book heatmap, liquidation map and funding/OI divergence — one data-driven core folds a recorded dataset into render frames, drawn in the browser."
   image:
     src: /wickra-mark.svg
     alt: Wickra X-Ray
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -46,10 +48,10 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-xray' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-xray' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-xray' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-xray-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-xray-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-xray/releases' },
-  { label: 'C#',     lang: 'bash', code: 'dotnet add package WickraXray' },
+  { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Xray' },
   { label: 'Go',     lang: 'bash', code: 'go get github.com/wickra-lib/wickra-xray-go' },
   { label: 'Java',   lang: 'xml',  code: '<!-- Maven Central -->\n<dependency>\n  <groupId>org.wickra</groupId>\n  <artifactId>wickra-xray</artifactId>\n  <version>0.2.4</version>\n</dependency>' },
   { label: 'R',      lang: 'r',    code: 'install.packages("wickraxray", repos = "https://wickra-lib.r-universe.dev")' },
@@ -140,5 +142,5 @@ computed from the same typed microstructure feeds that
 [`wickra-exchange`](https://github.com/wickra-lib/wickra-exchange) produce, so an X-ray
 shows exactly the numbers a backtest or a live chart would see.
 
-> Wickra X-Ray is a software library, not a trading system, and gives no financial
-> advice — use at your own risk.
+> A picture of past microstructure is something to study, not a signal to follow.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
